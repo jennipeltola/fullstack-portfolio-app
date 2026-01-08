@@ -1,0 +1,53 @@
+# GET the home route
+GET http://localhost:3000/
+
+###
+
+# GET all questions
+GET http://localhost:3000/api/questions
+
+###
+
+# GET a specific question by ID
+GET http://localhost:3000/api/questions/1
+
+###
+
+# DELETE a question by ID
+DELETE http://localhost:3000/api/questions/1
+
+###
+
+# POST a new question
+POST http://localhost:3000/api/questions/
+Content-Type: application/json
+
+{
+  "english": "dog",
+  "finnish": "koira"
+}
+
+###
+
+# PUT to update a question by ID
+# Replace ID and values as needed
+PUT http://localhost:3000/api/questions/1
+Content-Type: application/json
+
+{
+  "english": "cat",
+  "finnish": "kissa",
+}
+
+###
+
+# PATCH to partially update a question by ID
+# Replace ID and values as needed
+PATCH http://localhost:3000/api/questions/1
+Content-Type: application/json
+
+{
+  "english": "animal"
+}
+
+###

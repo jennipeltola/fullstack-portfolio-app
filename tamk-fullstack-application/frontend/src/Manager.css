@@ -1,0 +1,86 @@
+.manager {
+    display: block;
+    padding: 20px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.manager h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.manager p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.no-questions {
+    color: red;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.overflow {
+    overflow-x: auto;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 4px;
+    text-align: left;
+}
+
+table th {
+    font-size: 14px;
+    background-color: #f4f4f4;
+    color: black;
+}
+
+table td {
+    font-size: 12px;
+}
+
+tr:nth-child(odd) {
+    background-color: rgb(83, 83, 83);
+}
+
+.manager button {
+    padding: 5px;
+    border: none;
+    background-color: #f44336;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    max-width: 100%;
+    word-wrap: break-word;
+    text-align: center;
+    overflow: hidden;
+}
+
+.manager button:hover {
+    background-color: #fcc8c5;
+}
+
+.clear {
+    display: block;
+    width: auto;
+    max-width: 200px;
+    background-color: #f32121;
+    margin-top: 20px;
+}
+
+.delete {
+    font-size: 12px;
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    background-color: #f32121;
+    margin-top: 10px;
+
+}

@@ -1,0 +1,52 @@
+/* Quiz page styling */
+.quiz {
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Styling for choices buttons */
+.answers {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    margin: 10px auto;
+    padding: 10px 15px;
+    border: 2px solid #d7d4ff;
+    border-radius: 15px;
+    background-color: white;
+    color: #000000;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    min-height: 50px;
+    height: auto;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.answers p {
+    margin: 0px;
+    padding: 0px;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.answers:hover {
+    background-color: rgb(122, 237, 77);
+}
+
+.answers:focus {
+    outline: none;
+}
