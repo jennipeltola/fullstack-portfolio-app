@@ -10,7 +10,7 @@ The layout is designed to be mobile-first and the app works both on desktop and 
 
 # Motivation
 
-When I first received the assignment, I immediately had the idea to modify it to suit the needs of my autistic daughter, who was almost 5 years old during the time of development and was oddly interested in learning the English language. Instead of using the suggested layout where the user would have to type in the translations for the words, I made the app to look more like a quizzing game where the user has to pick the correct translation from a coupe of options. This worked better for my daughter, who could read English but not write it. I also wanted to design the program to be reusable in order to develop it further during my own time, so that it could later be used as a quizzing app for other subjects as well.
+When I first received the assignment, I immediately had the idea to modify it to suit the needs of my autistic daughter, who was almost 5 years old during the time of development and was oddly interested in learning the English language. Instead of using the suggested layout where the user would have to type in the translations for the words, I made the app to look more like a quizzing game where the user has to pick the correct translation from a couple of options. This worked better for my daughter, who could read English but not write it. I also wanted to design the program to be reusable in order to develop it further during my own time, so that it could later be used as a quizzing app for other subjects as well.
 
 # Build status
 
@@ -24,11 +24,11 @@ Click the link at the beginning of this file or click [HERE](https://tamk-fullst
  - Ensure you have the latest Node.js installed on your computer (you can get it [HERE](https://nodejs.org/en)
  - Open your command prompt and type in the command
    ```
-   git clone https://github.com/jennipeltola/tamk-fullstack-application.git
+   git clone https://github.com/jennipeltola/fullstack-portfolio-app.git
    ```
  - Navigate to the root of the project, for example:
    ```
-   C:\Users\You\cd tamk-fullstack-application
+   C:\Users\You\cd fullstack-portfolio-app
    ```
  - Type in commands:
    ```
@@ -40,7 +40,7 @@ Click the link at the beginning of this file or click [HERE](https://tamk-fullst
 
 # Tools used
 
-**Backend**  - SQLite, Javascript, Nodejs\
+**Backend**  - SQLite, Javascript, Node.js\
 **Frontend** - Vite + React, Javascript, CSS
 
 # Features
@@ -62,6 +62,20 @@ The app consists of different views with their own features:
 # Localization
 
 The UI and pop-up messages have been translated in Finnish and the user may choose their language from the Home page of the app.
+
+# Screenshots
+
+## Homepage
+<img src="https://github.com/user-attachments/assets/a968ac8a-9ff7-45b8-91c3-76546b96e427" width="420">
+
+## Admin View
+<img src="https://github.com/user-attachments/assets/2780acbc-d75b-4f28-a352-4f0ca13a5cf0" width="420">
+
+## Manager View
+<img src="https://github.com/user-attachments/assets/b8c6f14b-2017-4faf-998e-e42363735dca" width="600">
+
+## Player View
+<img src="https://github.com/user-attachments/assets/a85a7477-e761-4322-b37c-430b83d57172" width="600">
 
 # Future development
 
